@@ -1,0 +1,797 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZJWC6DHDZ5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZJWC6DHDZ5');
+</script>
+
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<link rel="icon" href="data:," />
+<title>Shipping Cost &amp; Transit Time Calculators — Parcel, LTL &amp; Fuel Surcharge</title>
+<meta name="description" content="Free shipping calculators: parcel shipping cost, transit time by mode, delivery date, fuel surcharge, cost per mile and LTL vs parcel." />
+<link rel="canonical" href="https://activemuse5.github.io/shipping-cost-transit-calculators/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Shipping Cost &amp; Transit Time Calculators — Parcel, LTL &amp; Fuel Surcharge" />
+<meta property="og:description" content="Free shipping calculators: parcel shipping cost, transit time by mode, delivery date, fuel surcharge, cost per mile and LTL vs parcel." />
+<meta property="og:url" content="https://activemuse5.github.io/shipping-cost-transit-calculators/" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Shipping Cost &amp; Transit Time Calculators — Parcel, LTL &amp; Fuel Surcharge" />
+<meta name="twitter:description" content="Free shipping calculators: parcel shipping cost, transit time by mode, delivery date, fuel surcharge, cost per mile and LTL vs parcel." />
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4967536462781212" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Shipping Cost & Transit Time Calculators",
+      "url": "https://activemuse5.github.io/shipping-cost-transit-calculators/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "description": "Free shipping calculators: parcel shipping cost, transit time by mode, delivery date, fuel surcharge, cost per mile and LTL vs parcel."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "How is dimensional weight calculated?", "acceptedAnswer": { "@type": "Answer", "text": "Dimensional weight = length × width × height in inches ÷ 139 for daily rates (or ÷ 166 for retail rates), rounded up to the next whole pound. Billable weight is the greater of the actual weight and the dimensional weight. For example, an 18 by 14 by 12 in box is 3,024 cubic inches, so 3,024 ÷ 139 = 21.76, billed as 22 lb. Use Tool 1 to check your own box." } },
+        { "@type": "Question", "name": "How many days does UPS/FedEx Ground take by zone?", "acceptedAnswer": { "@type": "Answer", "text": "Typical Ground transit: zone 2 → 1 business day; zone 3 → 1–2; zone 4 → 2–3; zone 5 → 3–4; zone 6 → 4–5; zone 7 → 5–6; zone 8 → 5–7 business days. These are typical ranges, not guarantees, and the ship day does not count — transit starts the next business day. Use Tool 2 for your own zone and distance." } },
+        { "@type": "Question", "name": "How many miles can a truck drive in a day?", "acceptedAnswer": { "@type": "Answer", "text": "About 500 miles a day for a solo FTL driver and about 900 miles a day for a team, because federal Hours of Service let a solo driver drive up to 11 hours inside a 14-hour window. LTL runs about 450 miles a day plus a handling day. So a 1,200-mile lane takes about 3 days solo, 2 days with a team and 4 days by LTL. Use Tool 2 to work out your own distance." } },
+        { "@type": "Question", "name": "How is a fuel surcharge calculated?", "acceptedAnswer": { "@type": "Answer", "text": "Two ways. As a percentage: surcharge = linehaul × the carrier's fuel surcharge percentage — it applies to the linehaul only, not to accessorials such as liftgate or detention. As a per-mile figure: (diesel price − peg price) ÷ MPG; with diesel at $3.85, a $1.25 peg and 6 MPG that is $0.43 per mile. The usual index is the EIA weekly diesel average, but EIA sets no universal formula — the percentage comes from your carrier's table. Use Tool 4 for both methods." } },
+        { "@type": "Question", "name": "When is LTL cheaper than parcel?", "acceptedAnswer": { "@type": "Answer", "text": "Roughly above 150–200 lb on a commercial lane with dock access, LTL usually wins; below about 150 lb parcel usually wins. Residential delivery moves the crossover up by roughly 50–100 lb because LTL adds residential and liftgate surcharges. There is no universal weight — price both modes on your own rates before booking. Use Tool 6 to compare them side by side." } },
+        { "@type": "Question", "name": "What is the parcel weight and size limit?", "acceptedAnswer": { "@type": "Answer", "text": "Major parcel carriers limit each package to 150 lb, with length plus girth of no more than 165 inches and a maximum length of 108 inches. The 150 lb limit applies to each package, not to the whole order — six 50 lb cartons are fine as parcel, but one 160 lb carton is not. Use Tool 6 to see when a multi-carton shipment should switch to LTL." } },
+        { "@type": "Question", "name": "How do I work out a delivery date from transit days?", "acceptedAnswer": { "@type": "Answer", "text": "Count from the next business day after the ship date — the ship day does not count. Ship on Wednesday 9 December 2026 with 3 business days of transit and delivery is Monday 14 December 2026 (Thursday 10, Friday 11, then Monday 14, skipping the weekend). Use Tool 3 to add business days to any ship date." } },
+        { "@type": "Question", "name": "Are these shipping costs real quotes?", "acceptedAnswer": { "@type": "Answer", "text": "No — every figure on this page is a planning estimate. Parcel costs use a simplified linear model with the base and per-lb rates you enter, transit times are typical ranges, and fuel surcharges use the percentage or diesel price you enter. For the binding price and transit time, check your carrier's tariff or service guide — or the carrier's own time-in-transit tool — before you book." } }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --line:#e2e8f0;
+    --accent:#92400e; --accent-dark:#451a03;
+    --tint:#fffbeb; --tint-line:#fde68a; --stat:#ffffff;
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    line-height:1.55;font-size:16px}
+  button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+  a{color:var(--accent)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+  nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+  .brand{font-weight:800;font-size:1.05rem;color:var(--ink);text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:8px}
+  .brand svg{flex:none}
+  nav a.nl{color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:600;padding:8px 10px;border-radius:8px}
+  nav a.nl:hover{color:var(--accent);background:var(--tint)}
+  header.hero{padding:34px 0 8px}
+  header.hero h1{font-size:2rem;line-height:1.15;margin:0 0 10px;letter-spacing:-.02em}
+  header.hero p{color:var(--muted);max-width:72ch;margin:0 0 12px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.85rem;font-weight:600;color:var(--muted)}
+  .chip b{color:var(--accent-dark)}
+  .start{margin:14px 0 0;font-size:1rem}
+  .start a{font-weight:700}
+  section{padding:26px 0 6px;scroll-margin-top:84px}
+  #top{scroll-margin-top:84px}
+  h2.sec{font-size:1.45rem;margin:0 0 6px;letter-spacing:-.01em}
+  p.secsub{color:var(--muted);margin:0 0 18px;max-width:75ch}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .tool{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:0 1px 2px rgba(15,23,42,.04);scroll-margin-top:84px}
+  .tool-head{display:flex;gap:12px;align-items:flex-start;margin-bottom:14px}
+  .icon{flex:none;width:44px;height:44px;border-radius:10px;background:var(--tint);border:1px solid var(--tint-line);display:flex;align-items:center;justify-content:center}
+  .tool-head h3{margin:0;font-size:1.12rem;line-height:1.25}
+  .tool-head p{margin:2px 0 0;color:var(--muted);font-size:.9rem}
+  .fields{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px}
+  .field label{display:block;font-size:.82rem;font-weight:700;color:var(--muted);margin-bottom:4px}
+  .field input,.field select{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:9px;font-size:1rem;background:#fff;color:var(--ink)}
+  .field input:focus,.field select:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+  .field.full{grid-column:1 / -1}
+  .check{display:flex;align-items:center;gap:8px;font-size:.92rem;font-weight:600;color:var(--muted)}
+  .check input{width:1.1rem;height:1.1rem;accent-color:var(--accent)}
+  .result{margin-top:16px;background:var(--tint);border:1px solid var(--tint-line);border-radius:12px;padding:16px}
+  .result .big-label{font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--accent)}
+  .result .big{font-size:2.1rem;font-weight:800;line-height:1.1;color:var(--accent-dark);margin:2px 0 12px}
+  .result .big small{font-size:1rem;font-weight:700;color:var(--muted)}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .stat{background:var(--stat);border:1px solid var(--tint-line);border-radius:9px;padding:8px 10px}
+  .stat .v{font-size:1.08rem;font-weight:800}
+  .stat .k{font-size:.76rem;color:var(--muted);font-weight:600}
+  .formula{margin:12px 0 0;font-size:.85rem;color:var(--muted)}
+  .formula code{background:#fff;border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.82rem;color:var(--ink)}
+  .help{margin:10px 0 0;font-size:.87rem;color:var(--muted)}
+  .help b{color:var(--accent-dark)}
+  .guide{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin-bottom:16px}
+  .guide h3{margin:0 0 8px;font-size:1.2rem}
+  .guide p{color:var(--muted);margin:0 0 10px}
+  .guide p:last-child{margin-bottom:0}
+  .worked{background:var(--tint);border:1px solid var(--tint-line);border-radius:10px;padding:12px 14px;color:var(--ink);font-size:.95rem}
+  .worked b{color:var(--accent-dark)}
+  .cta{margin-top:12px}
+  .cta a{font-weight:700}
+  details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+  details summary{cursor:pointer;font-weight:700;padding:14px 16px;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"+";font-size:1.3rem;color:var(--accent);font-weight:800;flex:none}
+  details[open ] summary::after{content:"–"}
+  details .ans{padding:0 16px 16px;color:var(--muted)}
+  .links{display:flex;flex-wrap:wrap;gap:10px}
+  .links a{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;text-decoration:none;font-weight:600;font-size:.93rem;min-height:2.25rem;display:inline-flex;align-items:center}
+  .links a:hover{border-color:var(--accent);background:var(--tint)}
+  .trust{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .trust .box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .trust h3{margin:0 0 8px;font-size:1.05rem}
+  .trust p{margin:0;color:var(--muted);font-size:.93rem}
+  table.ref{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:.93rem}
+  .ref-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  table.ref th,table.ref td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left}
+  table.ref th{background:var(--tint);color:var(--accent-dark)}
+  table.ref tr:last-child td{border-bottom:0}
+  footer{margin-top:34px;border-top:1px solid var(--line);background:#fff;padding:22px 0 30px}
+  footer p{margin:0 0 6px;color:var(--muted);font-size:.9rem}
+  footer p strong{color:var(--ink)}
+  @media (max-width:760px){
+    .grid,.trust{grid-template-columns:1fr}
+    header.hero h1{font-size:1.6rem}
+    .result .big{font-size:1.8rem}
+    nav a.nl{padding:8px 6px;font-size:.86rem}
+  }
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#451a03" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 8h13v8H1z"/><path d="M14 11h4l3 3v2h-7"/><circle cx="6" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg>
+      Shipping Cost &amp; Transit Time Calculators
+    </a>
+    <a class="nl" href="#tools">Calculators</a>
+    <a class="nl" href="#guides">Guides</a>
+    <a class="nl" href="#faq">FAQ</a>
+    <a class="nl" href="#about">About</a>
+  </div>
+</nav>
+
+<div class="wrap" id="top">
+  <header class="hero">
+    <h1>Shipping Cost &amp; Transit Time Calculators — Parcel, LTL &amp; Fuel Surcharge</h1>
+    <p>Six free shipping calculators: parcel shipping cost with dimensional weight, transit time by mode, delivery date from transit days, fuel surcharge two ways, cost per mile and an LTL vs parcel comparison. Every result is a planning estimate, never a quote — parcel rates use a simplified linear model with the base and per-lb figures you enter, transit times are typical ranges, and fuel surcharges use the percentage or diesel price you enter. Check your carrier's tariff and time-in-transit tool for the binding price and date before you book.</p>
+    <div class="chips" aria-label="Figures used by all calculators">
+      <span class="chip">DIM divisor: <b>139 daily · 166 retail</b> — 18 × 14 × 12 in box bills at <b>22 lb</b></span>
+      <span class="chip">Ground zone 5: <b>3–4 business days</b></span>
+      <span class="chip">FTL solo: <b>~500 mi/day</b> · Team: <b>~900 mi/day</b> · LTL: <b>450 + 1 day</b></span>
+      <span class="chip">Free · No sign-up · Runs in your browser</span>
+    </div>
+    <p class="start">Start here: <a href="#tool-parcel">Tool 1 — Parcel Shipping Cost Estimator</a> — enter your box size and weight to see the dimensional weight, billable weight and estimated shipping cost.</p>
+    <p>Every tool uses the same published rules: dimensional weight is cubic inches ÷ 139 (daily rates) or ÷ 166 (retail), rounded <b>up</b> to the next whole pound, and billable weight is the greater of actual and dimensional weight. Transit days are worked out from miles per driving day — about 500 for a solo driver, about 900 for a team, about 450 plus a handling day for LTL — because federal Hours of Service let a solo driver drive up to 11 hours inside a 14-hour window. A fuel surcharge applies to the linehaul only, never to accessorials. The ship day never counts — transit starts the next business day.</p>
+  </header>
+
+  <section id="tools">
+    <h2 class="sec">The six shipping cost &amp; transit time calculators</h2>
+    <p class="secsub">All six tools run instantly in your browser. Change any input and the result updates straight away. Figures are estimates based on the rates and dimensions you enter — no carrier quotes or live prices are given anywhere on this page.</p>
+
+    <div class="grid">
+
+      <!-- 1. Parcel Shipping Cost Estimator -->
+      <article class="tool" id="tool-parcel">
+        <div class="tool-head">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#451a03" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.3 7 12 12l8.7-5"/><path d="M12 22V12"/></svg></div>
+          <div><h3>1. Parcel Shipping Cost Estimator</h3><p>Dimensional weight, billable weight and an estimated parcel shipping cost from the base and per-lb rates you enter.</p></div>
+        </div>
+        <div class="fields">
+          <div class="field"><label for="t1-l">Length (in)</label><input id="t1-l" type="number" inputmode="decimal" value="18" min="0" step="any"></div>
+          <div class="field"><label for="t1-w">Width (in)</label><input id="t1-w" type="number" inputmode="decimal" value="14" min="0" step="any"></div>
+          <div class="field"><label for="t1-h">Height (in)</label><input id="t1-h" type="number" inputmode="decimal" value="12" min="0" step="any"></div>
+          <div class="field"><label for="t1-weight">Actual weight (lb)</label><input id="t1-weight" type="number" inputmode="decimal" value="15" min="0" step="any"></div>
+          <div class="field"><label for="t1-divisor">DIM divisor</label><select id="t1-divisor">
+            <option value="139" selected>139 — daily / account rates</option>
+            <option value="166">166 — retail rates</option>
+          </select></div>
+          <div class="field"><label for="t1-zone">Destination zone</label><select id="t1-zone">
+            <option value="2">Zone 2</option>
+            <option value="3">Zone 3</option>
+            <option value="4">Zone 4</option>
+            <option value="5" selected>Zone 5</option>
+            <option value="6">Zone 6</option>
+            <option value="7">Zone 7</option>
+            <option value="8">Zone 8</option>
+          </select></div>
+          <div class="field full"><label for="t1-service">Service</label><select id="t1-service">
+            <option value="ground" selected>Ground</option>
+            <option value="2day">2nd Day Air</option>
+            <option value="nextday">Next Day Air</option>
+          </select></div>
+          <div class="field"><label for="t1-base">Base rate ($)</label><input id="t1-base" type="number" inputmode="decimal" value="8.50" min="0" step="any"></div>
+          <div class="field"><label for="t1-perlb">Per-lb rate ($)</label><input id="t1-perlb" type="number" inputmode="decimal" value="0.85" min="0" step="any"></div>
+          <div class="field full"><label for="t1-fsc">Fuel surcharge (%)</label><input id="t1-fsc" type="number" inputmode="decimal" value="12" min="0" step="any"></div>
+        </div>
+        <div class="result" aria-live="polite">
+          <div class="big-label">Estimated shipping cost</div>
+          <div class="big"><span id="t1-total">$30.46</span></div>
+          <div class="stats">
+            <div class="stat"><div class="v" id="t1-dim">22 lb</div><div class="k">DIM weight (3,024 in³ ÷ 139, rounded up)</div></div>
+            <div class="stat"><div class="v" id="t1-billable">22 lb</div><div class="k">Billable weight (greater of actual / DIM)</div></div>
+            <div class="stat"><div class="v" id="t1-basecharge">$27.20</div><div class="k">Base charge ($8.50 + 22 × $0.85)</div></div>
+            <div class="stat"><div class="v" id="t1-fscamt">$3.26</div><div class="k">Fuel surcharge (12% of base charge)</div></div>
+            <div class="stat"><div class="v" id="t1-cubic">3,024 in³</div><div class="k">Cubic inches (18 × 14 × 12)</div></div>
+            <div class="stat"><div class="v" id="t1-transit">3–4 business days</div><div class="k" id="t1-transit-k">Typical transit — Ground, zone 5</div></div>
+          </div>
+          <p class="formula">How it works: <code>DIM weight = length × width × height ÷ divisor</code>, rounded UP to the next whole pound (carrier rule); <code>billable = max(actual, DIM)</code>; <code>base charge = base rate + billable × per-lb rate</code>; <code>fuel surcharge = base charge × %</code>; <code>total = base charge + fuel surcharge</code>. Money is rounded to 2 decimal places; DIM and billable pounds are whole pounds.</p>
+        </div>
+        <p class="help">Simplified linear model — enter your carrier's quoted base and per-lb figures. Real parcel rates use a zone×weight matrix; treat this as a planning estimate, not a quote. DIM weight uses the carrier rule: each dimension rounded to the nearest inch, cubic inches ÷ divisor, rounded UP to the next whole pound; billable = greater of actual and DIM. The service changes only the transit note, not the price model.</p>
+      </article>
+
+      <!-- 2. Transit Time Estimator -->
+      <article class="tool" id="tool-transit">
+        <div class="tool-head">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#451a03" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 8h13v8H1z"/><path d="M14 11h4l3 3v2h-7"/><circle cx="6" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg></div>
+          <div><h3>2. Transit Time Estimator</h3><p>How many business days a lane takes by parcel Ground, LTL, FTL solo, FTL team or expedited team — all five modes side by side.</p></div>
+        </div>
+        <div class="fields">
+          <div class="field"><label for="t2-miles">Distance (miles)</label><input id="t2-miles" type="number" inputmode="decimal" value="1200" min="0" step="any"></div>
+          <div class="field"><label for="t2-mode">Mode</label><select id="t2-mode">
+            <option value="parcel">Parcel Ground by zone</option>
+            <option value="ltl">LTL</option>
+            <option value="solo" selected>FTL Solo</option>
+            <option value="team">FTL Team</option>
+            <option value="expedited">Expedited Team</option>
+          </select></div>
+          <div class="field full" id="t2-zone-wrap" style="display:none"><label for="t2-zone">Destination zone (Parcel Ground)</label><select id="t2-zone">
+            <option value="2">Zone 2</option>
+            <option value="3">Zone 3</option>
+            <option value="4">Zone 4</option>
+            <option value="5" selected>Zone 5</option>
+            <option value="6">Zone 6</option>
+            <option value="7">Zone 7</option>
+            <option value="8">Zone 8</option>
+          </select></div>
+        </div>
+        <div class="result" aria-live="polite">
+          <div class="big-label" id="t2-biglabel">FTL Solo transit (estimate)</div>
+          <div class="big"><span id="t2-big">3</span> <small>business days</small></div>
+          <div class="stats">
+            <div class="stat"><div class="v" id="t2-solo">3 business days</div><div class="k">FTL Solo — ceil(miles ÷ 500)</div></div>
+            <div class="stat"><div class="v" id="t2-ltl">4 business days</div><div class="k">LTL — ceil(miles ÷ 450) + 1 handling day</div></div>
+            <div class="stat"><div class="v" id="t2-team">2 business days</div><div class="k">FTL Team — ceil(miles ÷ 900)</div></div>
+            <div class="stat"><div class="v" id="t2-expedited">2 business days</div><div class="k">Expedited Team — ceil(miles ÷ 1,000)</div></div>
+            <div class="stat"><div class="v" id="t2-parcel">3–4 business days</div><div class="k" id="t2-parcel-k">Parcel Ground — zone 5 (typical range)</div></div>
+            <div class="stat"><div class="v" id="t2-mpd">500 mi/day</div><div class="k" id="t2-mpd-k">Miles per day — FTL Solo</div></div>
+          </div>
+          <p class="formula">How it works: <code>FTL Solo = ceil(miles ÷ 500)</code>; <code>LTL = ceil(miles ÷ 450) + 1 handling day</code>; <code>FTL Team = ceil(miles ÷ 900)</code>; <code>Expedited Team = ceil(miles ÷ 1,000)</code> (top of the published 900–1,100 team range); Parcel Ground uses the zone table in Guide 2. Typical ranges, not guarantees; exact date comes from the carrier's time-in-transit tool. The ship day does not count — transit starts the next business day.</p>
+        </div>
+        <p class="help">A solo driver may drive up to 11 hours inside a 14-hour window (federal Hours of Service) — that is why planners use <b>~500 miles per driving day</b>. LTL adds a handling day because the freight is sorted through terminals. Friday pickups and weekends add days: a Friday ship with 3 transit days delivers the following Wednesday.</p>
+      </article>
+
+      <!-- 3. Delivery Date Calculator -->
+      <article class="tool" id="tool-delivery">
+        <div class="tool-head">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#451a03" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg></div>
+          <div><h3>3. Delivery Date Calculator</h3><p>Add business days to a ship date and get the delivery date — skipping weekends, and US federal holidays if you ask it to.</p></div>
+        </div>
+        <div class="fields">
+          <div class="field"><label for="t3-ship">Ship date</label><input id="t3-ship" type="date" value="2026-12-09"></div>
+          <div class="field"><label for="t3-days">Transit (business days)</label><input id="t3-days" type="number" inputmode="decimal" value="3" min="0" step="1"></div>
+          <div class="field full"><label class="check"><input id="t3-weekends" type="checkbox" checked> Skip weekends (Saturday &amp; Sunday)</label></div>
+          <div class="field full"><label class="check"><input id="t3-holidays" type="checkbox"> Skip US federal holidays (2026–2027 list)</label></div>
+        </div>
+        <div class="result" aria-live="polite">
+          <div class="big-label">Estimated delivery date</div>
+          <div class="big"><span id="t3-delivery">Monday, 14 December 2026</span></div>
+          <div class="stats">
+            <div class="stat"><div class="v" id="t3-day1">Thu 10 Dec 2026</div><div class="k" id="t3-day1-k">Business day 1</div></div>
+            <div class="stat"><div class="v" id="t3-day2">Fri 11 Dec 2026</div><div class="k" id="t3-day2-k">Business day 2</div></div>
+            <div class="stat"><div class="v" id="t3-day3">Mon 14 Dec 2026</div><div class="k" id="t3-day3-k">Business day 3 (delivery)</div></div>
+            <div class="stat"><div class="v" id="t3-shipday">Wed 9 Dec 2026</div><div class="k">Ship day — does not count</div></div>
+            <div class="stat"><div class="v" id="t3-weekends-skipped">2</div><div class="k">Weekend days skipped</div></div>
+            <div class="stat"><div class="v" id="t3-holidays-skipped">0</div><div class="k">Federal holidays skipped</div></div>
+          </div>
+          <p class="formula">How it works: transit counts from the <code>next business day</code> after shipping — the ship day itself never counts. Weekends are skipped when the box is ticked; federal holidays (2026–2027 observed dates: Christmas Day 2026-12-25, New Year's Day 2027-01-01 and the other federal holidays) are skipped only when that box is ticked.</p>
+        </div>
+        <p class="help">This tool <b>adds</b> business days to a date. That is different from counting the business days between two dates, which is what the Business Days tool on the Date &amp; Time Calculators page does. Carrier cut-off times matter too: a shipment tendered after the daily cut-off counts as shipped the next business day.</p>
+      </article>
+
+      <!-- 4. Fuel Surcharge Calculator -->
+      <article class="tool" id="tool-fuel">
+        <div class="tool-head">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#451a03" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 1v22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+          <div><h3>4. Fuel Surcharge Calculator</h3><p>Fuel surcharge two ways: as a percentage of the linehaul, or per mile from the diesel price — the two methods carriers actually use.</p></div>
+        </div>
+        <div class="fields">
+          <div class="field full"><label for="t4-method">Method</label><select id="t4-method">
+            <option value="pct" selected>Percentage of linehaul</option>
+            <option value="permile">Per mile from diesel price</option>
+          </select></div>
+          <div id="t4-group-pct">
+            <div class="fields">
+              <div class="field"><label for="t4-linehaul">Linehaul ($)</label><input id="t4-linehaul" type="number" inputmode="decimal" value="1200" min="0" step="any"></div>
+              <div class="field"><label for="t4-pct">Surcharge (%)</label><input id="t4-pct" type="number" inputmode="decimal" value="28" min="0" step="any"></div>
+            </div>
+          </div>
+          <div id="t4-group-permile" style="display:none">
+            <div class="fields">
+              <div class="field"><label for="t4-diesel">Diesel price ($/gal)</label><input id="t4-diesel" type="number" inputmode="decimal" value="3.85" min="0" step="any"></div>
+              <div class="field"><label for="t4-peg">Peg / base price ($/gal)</label><input id="t4-peg" type="number" inputmode="decimal" value="1.25" min="0" step="any"></div>
+              <div class="field"><label for="t4-mpg">Fuel economy (MPG)</label><input id="t4-mpg" type="number" inputmode="decimal" value="6" min="0" step="any"></div>
+              <div class="field"><label for="t4-miles">Miles</label><input id="t4-miles" type="number" inputmode="decimal" value="1000" min="0" step="any"></div>
+            </div>
+          </div>
+        </div>
+        <div class="result" aria-live="polite">
+          <div class="big-label" id="t4-biglabel">Fuel surcharge (estimate)</div>
+          <div class="big"><span id="t4-big">$336.00</span></div>
+          <div class="stats" id="t4-stats-pct">
+            <div class="stat"><div class="v" id="t4-linehaulv">$1,200.00</div><div class="k">Linehaul</div></div>
+            <div class="stat"><div class="v" id="t4-pctv">28%</div><div class="k">Surcharge rate</div></div>
+            <div class="stat"><div class="v" id="t4-total">$1,536.00</div><div class="k">Total (linehaul + surcharge)</div></div>
+            <div class="stat"><div class="v">Linehaul only</div><div class="k">What the surcharge applies to</div></div>
+          </div>
+          <div class="stats" id="t4-stats-permile" style="display:none">
+            <div class="stat"><div class="v" id="t4-dieselv">$3.85/gal</div><div class="k">Diesel price</div></div>
+            <div class="stat"><div class="v" id="t4-pegv">$1.25/gal</div><div class="k">Peg / base price</div></div>
+            <div class="stat"><div class="v" id="t4-mpgv">6.0 MPG</div><div class="k">Fuel economy</div></div>
+            <div class="stat"><div class="v" id="t4-milesv">1,000 mi</div><div class="k">Miles</div></div>
+            <div class="stat"><div class="v" id="t4-permile">$0.4333/mi</div><div class="k">Surcharge per mile</div></div>
+            <div class="stat"><div class="v" id="t4-pmtotal">$433.33</div><div class="k">Total surcharge</div></div>
+          </div>
+          <p class="formula">How it works: <code>surcharge = linehaul × %</code> (percentage method) or <code>per-mile surcharge = (diesel price − peg price) ÷ MPG</code> and <code>total = per-mile × miles</code> (per-mile method). The surcharge applies to the linehaul only — accessorials (liftgate, detention, residential) sit outside it and carry no fuel. The % comes from your carrier's table for the shipment's mode and date; the EIA weekly diesel average is the usual index, but EIA sets no universal formula. Typical contract peg $1.20–$1.25/gal, typical 6 MPG.</p>
+        </div>
+        <p class="help">Estimate only. A $1,200 linehaul at 28% carries <b>$336.00</b> of fuel for a <b>$1,536.00</b> total; by the per-mile method, diesel at $3.85 against a $1.25 peg at 6 MPG is <b>$0.43 per mile</b>, or <b>$433.33</b> over 1,000 miles. Enter your carrier's own percentage or diesel figure — the defaults are examples, not quotes.</p>
+      </article>
+
+      <!-- 5. Cost Per Mile Calculator -->
+      <article class="tool" id="tool-mile">
+        <div class="tool-head">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#451a03" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+          <div><h3>5. Cost Per Mile Calculator</h3><p>Add up everything a truck costs to run and divide by the miles — the number every rate decision should start from.</p></div>
+        </div>
+        <div class="fields">
+          <div class="field"><label for="t5-fuel">Fuel ($)</label><input id="t5-fuel" type="number" inputmode="decimal" value="900" min="0" step="any"></div>
+          <div class="field"><label for="t5-driver">Driver pay ($)</label><input id="t5-driver" type="number" inputmode="decimal" value="700" min="0" step="any"></div>
+          <div class="field"><label for="t5-maint">Maintenance ($)</label><input id="t5-maint" type="number" inputmode="decimal" value="300" min="0" step="any"></div>
+          <div class="field"><label for="t5-tolls">Tolls ($)</label><input id="t5-tolls" type="number" inputmode="decimal" value="150" min="0" step="any"></div>
+          <div class="field"><label for="t5-other">Other costs ($)</label><input id="t5-other" type="number" inputmode="decimal" value="350" min="0" step="any"></div>
+          <div class="field"><label for="t5-miles">Miles</label><input id="t5-miles" type="number" inputmode="decimal" value="1000" min="0" step="any"></div>
+        </div>
+        <div class="result" aria-live="polite">
+          <div class="big-label">Cost per mile (estimate)</div>
+          <div class="big"><span id="t5-cpm">$2.40</span> <small>/mi</small></div>
+          <div class="stats">
+            <div class="stat"><div class="v" id="t5-total">$2,400.00</div><div class="k">Total cost</div></div>
+            <div class="stat"><div class="v" id="t5-fuelpm">$0.90/mi</div><div class="k">Fuel per mile</div></div>
+            <div class="stat"><div class="v" id="t5-driverpm">$0.70/mi</div><div class="k">Driver pay per mile</div></div>
+            <div class="stat"><div class="v" id="t5-maintpm">$0.30/mi</div><div class="k">Maintenance per mile</div></div>
+            <div class="stat"><div class="v" id="t5-tollspm">$0.15/mi</div><div class="k">Tolls per mile</div></div>
+            <div class="stat"><div class="v" id="t5-otherpm">$0.35/mi</div><div class="k">Other per mile</div></div>
+          </div>
+          <p class="formula">How it works: <code>total = fuel + driver pay + maintenance + tolls + other</code>; <code>cost per mile = total ÷ miles</code>; each line is also shown per mile. Published FTL market context: roughly $1.50–$3.50 per mile depending on market conditions.</p>
+        </div>
+        <p class="help">A planning figure, not a rate quote. Your own costs are what matter: fuel is usually the biggest line (here <b>$0.90/mi</b> of the <b>$2.40/mi</b> total), and a rate below your cost per mile loses money on every mile. Add insurance, depreciation and deadhead miles to "Other" if they are not in the lines above.</p>
+      </article>
+
+      <!-- 6. LTL vs Parcel Comparison -->
+      <article class="tool" id="tool-compare">
+        <div class="tool-head">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#451a03" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3 4 7l4 4"/><path d="M4 7h16"/><path d="m16 21 4-4-4-4"/><path d="M20 17H4"/></svg></div>
+          <div><h3>6. LTL vs Parcel Comparison</h3><p>Price the same multi-carton shipment both ways — parcel per carton against LTL per hundredweight — and see which mode wins on your rates.</p></div>
+        </div>
+        <div class="fields">
+          <div class="field"><label for="t6-cartons">Cartons</label><input id="t6-cartons" type="number" inputmode="decimal" value="6" min="0" step="any"></div>
+          <div class="field"><label for="t6-weight">Weight per carton (lb)</label><input id="t6-weight" type="number" inputmode="decimal" value="50" min="0" step="any"></div>
+          <div class="field"><label for="t6-l">Length per carton (in)</label><input id="t6-l" type="number" inputmode="decimal" value="18" min="0" step="any"></div>
+          <div class="field"><label for="t6-w">Width per carton (in)</label><input id="t6-w" type="number" inputmode="decimal" value="14" min="0" step="any"></div>
+          <div class="field"><label for="t6-h">Height per carton (in)</label><input id="t6-h" type="number" inputmode="decimal" value="12" min="0" step="any"></div>
+          <div class="field"><label for="t6-divisor">DIM divisor</label><select id="t6-divisor">
+            <option value="139" selected>139 — daily / account rates</option>
+            <option value="166">166 — retail rates</option>
+          </select></div>
+          <div class="field"><label for="t6-base">Parcel base rate per carton ($)</label><input id="t6-base" type="number" inputmode="decimal" value="8.50" min="0" step="any"></div>
+          <div class="field"><label for="t6-perlb">Parcel per-lb rate ($)</label><input id="t6-perlb" type="number" inputmode="decimal" value="0.85" min="0" step="any"></div>
+          <div class="field"><label for="t6-ltlrate">LTL rate ($ per CWT)</label><input id="t6-ltlrate" type="number" inputmode="decimal" value="46.40" min="0" step="any"></div>
+          <div class="field"><label for="t6-ltlmin">LTL minimum charge ($)</label><input id="t6-ltlmin" type="number" inputmode="decimal" value="0" min="0" step="any"></div>
+        </div>
+        <div class="result" aria-live="polite">
+          <div class="big-label">Verdict (estimate)</div>
+          <div class="big"><span id="t6-verdict">LTL cheaper by $166.80</span> <small id="t6-verdict-pct">54.5% cheaper than parcel</small></div>
+          <div class="stats">
+            <div class="stat"><div class="v" id="t6-parcel">$306.00</div><div class="k">Parcel total (6 cartons)</div></div>
+            <div class="stat"><div class="v" id="t6-ltl">$139.20</div><div class="k">LTL total (3.00 CWT)</div></div>
+            <div class="stat"><div class="v" id="t6-parcelper">$51.00</div><div class="k">Parcel cost per carton</div></div>
+            <div class="stat"><div class="v" id="t6-dim">22 lb</div><div class="k">DIM weight per carton (3,024 in³ ÷ 139)</div></div>
+            <div class="stat"><div class="v" id="t6-billable">50 lb</div><div class="k">Billable weight per carton</div></div>
+            <div class="stat"><div class="v" id="t6-totalwt">300 lb · 3.00 CWT</div><div class="k">Total shipment weight</div></div>
+          </div>
+          <p class="formula">How it works: per carton <code>DIM = ceil(length × width × height ÷ divisor)</code>; <code>billable = max(weight, DIM)</code>; <code>parcel total = cartons × (base + billable × per-lb)</code>; <code>LTL total = max(minimum, total weight ÷ 100 × rate per CWT)</code>. The $46.40 per CWT default is a published example rate — enter your own LTL rate; it is not a quote.</p>
+        </div>
+        <p class="help">Rule of thumb: above roughly <b>150–200 lb</b> on a commercial lane with dock access, LTL usually wins; below ~150 lb parcel usually wins; residential delivery moves the crossover up ~50–100 lb because LTL adds residential/liftgate surcharges. Parcel per-package limits: <b>150 lb, length + girth ≤ 165″, max length 108″</b>. There is no universal weight — price both modes on your own rates before booking.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="guides">
+    <h2 class="sec">Shipping cost &amp; transit time guides</h2>
+    <p class="secsub">Three short, practical guides that show the working behind the calculators — each with a worked example you can check against the tools above. Everything here is an estimate for planning, never a quote.</p>
+
+    <article class="guide">
+      <h3>Guide 1 — How to estimate parcel shipping cost</h3>
+      <p>Parcel cost starts with dimensional weight, because carriers bill the greater of what a box weighs and what it measures. Measure the outside of the box in inches, multiply length × width × height for the cubic inches, and divide by the divisor: 139 for daily or account rates, 166 for retail rates. Round the result UP to the next whole pound — a fraction of a pound always bills as a full pound. That is the DIM weight. The billable weight is the greater of the actual weight and the DIM weight, and the carrier prices the shipment on the billable weight.</p>
+      <p>Once you have the billable weight, the cost model is simple: base rate + billable weight × per-lb rate, then add the fuel surcharge as a percentage of that base charge. The base and per-lb rates come from your carrier — this page uses a simplified linear model, because real parcel pricing is a zone×weight matrix with a different price for every zone and weight break. That is why the result is a planning estimate: it is close enough to budget with and to compare options, but the binding price is always the carrier's tariff. The service you pick — Ground, 2nd Day Air or Next Day Air — changes the transit time, not the shape of this calculation. And remember the retail divisor: the same box billed at retail (÷ 166) has a smaller DIM weight than on an account rate (÷ 139), which is one reason account rates are usually cheaper.</p>
+      <p class="worked"><b>Worked example:</b> an 18 × 14 × 12 in box weighing 15 lb. Cubic inches: 18 × 14 × 12 = <b>3,024</b>. DIM weight: 3,024 ÷ 139 = 21.76, rounded up to <b>22 lb</b>. Billable weight: max(15, 22) = <b>22 lb</b>. Base charge: $8.50 + 22 × $0.85 = <b>$27.20</b>. Fuel surcharge at 12%: $27.20 × 12% = <b>$3.26</b>. Total: <b>$30.46</b>. Zone 5 Ground transit: <b>3–4 business days</b>. At the retail divisor the same box is 3,024 ÷ 166 = 18.22, rounded up to 19 lb — still billed at 19 lb against the 15 lb actual weight.</p>
+      <p class="cta">Run your own box in <a href="#tool-parcel">Tool 1 — Parcel Shipping Cost Estimator</a>.</p>
+    </article>
+
+    <article class="guide">
+      <h3>Guide 2 — How long freight takes: transit time by mode</h3>
+      <p>Transit time is miles divided by miles per driving day, rounded up — a 1,200-mile lane at 500 miles a day is 2.4 driving days, which is 3 business days, because a partial day still counts as a day. The miles-per-day figures come from federal Hours of Service: a solo driver may drive up to 11 hours inside a 14-hour window, which works out to about 500 miles a day. A team keeps the truck moving while one driver rests, so teams run about 900 miles a day (expedited teams up to about 1,000). LTL is slower per mile — about 450 miles a day — and adds a handling day, because the freight is unloaded, sorted and reloaded through terminals instead of going straight from pickup to delivery.</p>
+      <p>Parcel Ground does not work in miles at all: it works in zones, and the zone is set by how far the destination is from the origin. The published zone table is zone 2 → 1 business day, zone 3 → 1–2, zone 4 → 2–3, zone 5 → 3–4, zone 6 → 4–5, zone 7 → 5–6 and zone 8 → 5–7 business days. The mid-zones differ by about a day between published tables, which is why every figure here is a range — typical, never guaranteed. Two rules apply to every mode: the ship day does not count (transit starts the next business day), and a Friday pickup with a 3-day transit delivers the following Wednesday, because the weekend sits in the middle.</p>
+      <p class="worked"><b>Worked example:</b> 1,200 miles. FTL Solo: ceil(1,200 ÷ 500) = ceil(2.4) = <b>3 business days</b>. LTL: ceil(1,200 ÷ 450) + 1 handling day = 3 + 1 = <b>4 business days</b>. FTL Team: ceil(1,200 ÷ 900) = ceil(1.33) = <b>2 business days</b>. Expedited Team: ceil(1,200 ÷ 1,000) = <b>2 business days</b>. Parcel Ground zone 5: <b>3–4 business days</b>.</p>
+      <p class="cta">Work out your own distance in <a href="#tool-transit">Tool 2 — Transit Time Estimator</a> and turn transit days into a date in <a href="#tool-delivery">Tool 3 — Delivery Date Calculator</a>.</p>
+    </article>
+
+    <article class="guide">
+      <h3>Guide 3 — LTL vs parcel: when to switch</h3>
+      <p>The crossover from parcel to LTL sits at roughly 150–200 lb on a commercial lane with dock access. Below about 150 lb, parcel usually wins: the per-package network is built for small boxes and the price is low. Above roughly 150–200 lb, LTL usually wins: the freight moves on a pallet at a per-hundredweight rate, and the per-pound price falls fast as the weight rises. The crossover is a rule of thumb, not a law — there is no universal weight at which LTL becomes cheaper, so the honest answer is always to price both modes on your own rates before booking.</p>
+      <p>Three things move the crossover. First, the parcel limits: each package is capped at 150 lb, with length plus girth of no more than 165 inches and a maximum length of 108 inches — a shipment of six 50 lb cartons is fine as parcel, but one 160 lb carton is not. Second, residential delivery: LTL adds residential and liftgate surcharges, which move the crossover up by roughly 50–100 lb, so a residential shipment may stay on parcel well past 200 lb. Third, the DIM weight: a light, bulky carton bills at its DIM weight in parcel, which pushes the parcel price up and pulls the crossover down — six light cartons that bill at 22 lb each are a different parcel price from six dense ones that bill at 50 lb each.</p>
+      <p class="worked"><b>Worked example:</b> six cartons, 50 lb each, 18 × 14 × 12 in, divisor 139. Per carton DIM: ceil(3,024 ÷ 139) = <b>22 lb</b>; billable: max(50, 22) = <b>50 lb</b>. Parcel: 6 × ($8.50 + 50 × $0.85) = 6 × $51.00 = <b>$306.00</b>. LTL: total weight 300 lb = 3.00 CWT × $46.40 = <b>$139.20</b>. Verdict: <b>LTL cheaper by $166.80 (54.5%)</b> on the entered rates. The same comparison at 100 lb total would go the other way — run your own weights in the tool.</p>
+      <p class="cta">Compare your own shipment in <a href="#tool-compare">Tool 6 — LTL vs Parcel Comparison</a>.</p>
+    </article>
+
+    <h3 style="font-size:1.15rem;margin:22px 0 10px">Parcel Ground transit by zone (typical ranges, not guarantees)</h3>
+    <div class="ref-scroll">
+    <table class="ref">
+      <thead><tr><th>Zone</th><th>Typical Ground transit</th><th>What it means</th></tr></thead>
+      <tbody>
+        <tr><td>Zone 2</td><td>1 business day</td><td>Nearby — same region</td></tr>
+        <tr><td>Zone 3</td><td>1–2 business days</td><td>Regional</td></tr>
+        <tr><td>Zone 4</td><td>2–3 business days</td><td>Mid-distance</td></tr>
+        <tr><td>Zone 5</td><td>3–4 business days</td><td>Mid-distance</td></tr>
+        <tr><td>Zone 6</td><td>4–5 business days</td><td>Longer haul</td></tr>
+        <tr><td>Zone 7</td><td>5–6 business days</td><td>Cross-country</td></tr>
+        <tr><td>Zone 8</td><td>5–7 business days</td><td>Furthest — coast to coast</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="help" style="margin-top:10px">Zone table from published carrier guides (see the About section). Mid-zones differ by about a day between published tables, so every figure is a range. The ship day does not count — transit starts the next business day. Check your carrier's time-in-transit tool for the exact date.</p>
+  </section>
+
+  <section id="faq">
+    <h2 class="sec">Frequently asked questions</h2>
+    <p class="secsub">Straight answers on dimensional weight, Ground transit by zone, miles per day, fuel surcharges, the LTL vs parcel crossover, parcel limits and delivery dates.</p>
+
+    <details>
+      <summary>How is dimensional weight calculated?</summary>
+      <div class="ans">Dimensional weight = length × width × height in inches ÷ 139 for daily rates (or ÷ 166 for retail rates), rounded up to the next whole pound. Billable weight is the greater of the actual weight and the dimensional weight. For example, an 18 by 14 by 12 in box is 3,024 cubic inches, so 3,024 ÷ 139 = 21.76, billed as 22 lb. Use Tool 1 to check your own box.</div>
+    </details>
+    <details>
+      <summary>How many days does UPS/FedEx Ground take by zone?</summary>
+      <div class="ans">Typical Ground transit: zone 2 → 1 business day; zone 3 → 1–2; zone 4 → 2–3; zone 5 → 3–4; zone 6 → 4–5; zone 7 → 5–6; zone 8 → 5–7 business days. These are typical ranges, not guarantees, and the ship day does not count — transit starts the next business day. Use Tool 2 for your own zone and distance.</div>
+    </details>
+    <details>
+      <summary>How many miles can a truck drive in a day?</summary>
+      <div class="ans">About 500 miles a day for a solo FTL driver and about 900 miles a day for a team, because federal Hours of Service let a solo driver drive up to 11 hours inside a 14-hour window. LTL runs about 450 miles a day plus a handling day. So a 1,200-mile lane takes about 3 days solo, 2 days with a team and 4 days by LTL. Use Tool 2 to work out your own distance.</div>
+    </details>
+    <details>
+      <summary>How is a fuel surcharge calculated?</summary>
+      <div class="ans">Two ways. As a percentage: surcharge = linehaul × the carrier's fuel surcharge percentage — it applies to the linehaul only, not to accessorials such as liftgate or detention. As a per-mile figure: (diesel price − peg price) ÷ MPG; with diesel at $3.85, a $1.25 peg and 6 MPG that is $0.43 per mile. The usual index is the EIA weekly diesel average, but EIA sets no universal formula — the percentage comes from your carrier's table. Use Tool 4 for both methods.</div>
+    </details>
+    <details>
+      <summary>When is LTL cheaper than parcel?</summary>
+      <div class="ans">Roughly above 150–200 lb on a commercial lane with dock access, LTL usually wins; below about 150 lb parcel usually wins. Residential delivery moves the crossover up by roughly 50–100 lb because LTL adds residential and liftgate surcharges. There is no universal weight — price both modes on your own rates before booking. Use Tool 6 to compare them side by side.</div>
+    </details>
+    <details>
+      <summary>What is the parcel weight and size limit?</summary>
+      <div class="ans">Major parcel carriers limit each package to 150 lb, with length plus girth of no more than 165 inches and a maximum length of 108 inches. The 150 lb limit applies to each package, not to the whole order — six 50 lb cartons are fine as parcel, but one 160 lb carton is not. Use Tool 6 to see when a multi-carton shipment should switch to LTL.</div>
+    </details>
+    <details>
+      <summary>How do I work out a delivery date from transit days?</summary>
+      <div class="ans">Count from the next business day after the ship date — the ship day does not count. Ship on Wednesday 9 December 2026 with 3 business days of transit and delivery is Monday 14 December 2026 (Thursday 10, Friday 11, then Monday 14, skipping the weekend). Use Tool 3 to add business days to any ship date.</div>
+    </details>
+    <details>
+      <summary>Are these shipping costs real quotes?</summary>
+      <div class="ans">No — every figure on this page is a planning estimate. Parcel costs use a simplified linear model with the base and per-lb rates you enter, transit times are typical ranges, and fuel surcharges use the percentage or diesel price you enter. For the binding price and transit time, check your carrier's tariff or service guide — or the carrier's own time-in-transit tool — before you book.</div>
+    </details>
+  </section>
+
+  <section id="more">
+    <h2 class="sec">More free calculators</h2>
+    <p class="secsub">The rest of the Activemuse5 tools family — same deal: free, no sign-up, everything runs in your browser.</p>
+    <div class="links">
+      <a href="https://activemuse5.github.io/">Activemuse5 Tools</a>
+      <a href="https://activemuse5.github.io/freelance-money-toolkit/">Freelance Money Toolkit</a>
+      <a href="https://activemuse5.github.io/home-diy-calculators/">Home DIY Calculators</a>
+      <a href="https://activemuse5.github.io/pet-care-calculators/">Pet Care Calculators</a>
+      <a href="https://activemuse5.github.io/freight-ltl-calculators/">Freight / LTL Calculators</a>
+      <a href="https://activemuse5.github.io/fitness-calculators/">Fitness Calculators</a>
+      <a href="https://activemuse5.github.io/gpa-grade-calculators/">GPA &amp; Grade Calculators</a>
+      <a href="https://activemuse5.github.io/date-time-calculators/">Date &amp; Time Calculators</a>
+      <a href="https://activemuse5.github.io/tip-bill-calculators/">Tip &amp; Bill Calculators</a>
+      <a href="https://activemuse5.github.io/roofing-calculators/">Roofing Calculators</a>
+      <a href="https://activemuse5.github.io/paycheck-calculators/">Paycheck Calculators</a>
+      <a href="https://activemuse5.github.io/electricity-energy-calculators/">Electricity &amp; Energy Calculators</a>
+      <a href="https://activemuse5.github.io/sales-tax-calculators/">Sales Tax Calculators</a>
+      <a href="https://activemuse5.github.io/pallet-calculators/">Pallet Calculators</a>
+      <a href="https://activemuse5.github.io/cbm-container-calculators/">CBM &amp; Container Load Calculators</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 class="sec">About this site</h2>
+    <div class="trust">
+      <div class="box">
+        <h3>About</h3>
+        <p>Shipping Cost &amp; Transit Time Calculators is a free set of six tools: a parcel shipping cost estimator with dimensional weight, a transit time estimator by mode, a delivery date calculator, a fuel surcharge calculator (percentage and per-mile methods), a cost per mile calculator and an LTL vs parcel comparison. Every tool is built on dual-verified published figures — the DIM divisors and round-up rule from elleraudit.com, ltlmath.com, qeeplogistics.com and lunchboxhands.com; the Ground zone table from atoshi.com, goshipmint.com, parcelpath.com and boxhero.com; the miles-per-day rules and Hours of Service from directfleetdispatch.com, ship-ati.com, infinitycalculator.com and blackbridgelogistics.com; the fuel surcharge methods from rajotransportation.com, joinpst.com, infycalculator.com and truckfreightcalculator.com; and the LTL vs parcel crossover and parcel limits from wearewarp.com, redstagfulfillment.com, gotlcmovingandstorage.com and ebblogistics.com. Results are planning estimates, never quotes.</p>
+      </div>
+      <div class="box">
+        <h3>Privacy</h3>
+        <p>These calculators run 100% in your browser. Nothing you type into them is uploaded or stored by this page — there is no account and no form submission, and your inputs never leave your device. The page does send anonymous page-view counts to Google Analytics (property G-ZJWC6DHDZ5); it sends no calculator inputs. The page also carries the Google AdSense code (publisher ca-pub-4967536462781212), but ads are not active yet: the AdSense review is still pending, and ads will not run until that review passes. If ads are enabled in future, Google may use cookies to serve them, as described in Google's own privacy policy. Closing the tab clears everything.</p>
+      </div>
+      <div class="box">
+        <h3>Terms</h3>
+        <p>Use these tools for planning estimates only — never as quotes. Parcel costs use a simplified linear model with the base and per-lb rates you enter; real parcel pricing is a zone×weight matrix. Transit times are typical ranges, never guarantees. Fuel surcharges use the percentage or diesel price you enter; the percentage comes from your carrier's table. LTL rates are the ones you enter. Always check your carrier's tariff, service guide and time-in-transit tool for the binding price and delivery date before booking. We accept no liability for shipping, dispatch or rate decisions made based on these estimates — for the actual shipment, check your carrier and weigh the real boxes.</p>
+      </div>
+      <div class="box">
+        <h3>Affiliate Disclosure</h3>
+        <p>This site currently carries no affiliate links and earns no commission on any product or service mentioned. If affiliate links are ever added, they will be labelled as such on this page before they go live, and they will never change a calculator's formula or result.</p>
+      </div>
+      <div class="box">
+        <h3>Contact</h3>
+        <p>Spotted a wrong number, a transit time you would calculate differently, or a tool you wish existed? Email <a href="mailto:janmeshverma6@gmail.com">janmeshverma6@gmail.com</a> with the calculator name and the inputs you used, and the number will be checked against the published sources listed on this page.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Shipping Cost &amp; Transit Time Calculators — free, no sign-up, runs 100% in your browser.</strong></p>
+    <p>Revenue $0.00 — traffic no data — monetization not active.</p>
+    <p>Estimates only — never quotes. Parcel rates use a simplified model with your carrier's figures; transit times are typical ranges; check your carrier's tariff and time-in-transit tool before booking.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  function num(id){ var v = parseFloat(document.getElementById(id).value); return isFinite(v) ? v : 0; }
+  function set(id, txt){ document.getElementById(id).textContent = txt; }
+  function on(id, fn){ document.getElementById(id).addEventListener("input", fn); document.getElementById(id).addEventListener("change", fn); }
+  /* Display formatting ONLY: toFixed on the raw float (never Math.round(x*100)/100). */
+  function fmt(v, dec){
+    var s = v.toFixed(dec), parts = s.split("."), neg = "";
+    if (parts[0].charAt(0) === "-"){ neg = "-"; parts[0] = parts[0].slice(1); }
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return neg + parts.join(".");
+  }
+  function f1(v){ return fmt(v, 1); }
+  function f2(v){ return fmt(v, 2); }
+  function f4(v){ return fmt(v, 4); }
+  function i(v){ return fmt(v, 0); }
+  function money(v){ return (v < 0 ? "-$" : "$") + f2(Math.abs(v)); }
+  /* DIM ceil guard: subtract a 1e-9 epsilon so float dust (e.g. 3058/139 = 22.000000000000004)
+     never pushes an exact whole pound up to the next pound. Ceil here is on POUNDS per the
+     carrier rule, not on money — money is only ever rounded to 2dp for display. */
+  function dimCeil(x){ return Math.ceil(x - 1e-9); }
+  /* Parcel Ground zone -> typical transit days (published zone table; see Guide 2). */
+  var ZONE_DAYS = { 2: "1", 3: "1–2", 4: "2–3", 5: "3–4", 6: "4–5", 7: "5–6", 8: "5–7" };
+  function zoneDays(z){ return ZONE_DAYS[z] || ZONE_DAYS[5]; }
+
+  /* 1. Parcel Shipping Cost Estimator */
+  function calcT1(){
+    var L = num("t1-l"), W = num("t1-w"), H = num("t1-h"),
+        wt = num("t1-weight"), divisor = num("t1-divisor"),
+        zone = document.getElementById("t1-zone").value,
+        service = document.getElementById("t1-service").value,
+        base = num("t1-base"), perlb = num("t1-perlb"), fscPct = num("t1-fsc");
+    var cubic = (L > 0 && W > 0 && H > 0) ? L * W * H : 0;
+    var dim = (cubic > 0 && divisor > 0) ? dimCeil(cubic / divisor) : 0;
+    var billable = Math.max(wt, dim);
+    var baseCharge = base + billable * perlb;
+    var fsc = baseCharge * fscPct / 100;
+    var total = baseCharge + fsc;
+    var transit = "", transitK = "";
+    if (service === "ground"){ transit = zoneDays(zone) + " business days"; transitK = "Typical transit — Ground, zone " + zone; }
+    else if (service === "2day"){ transit = "2 business days"; transitK = "Typical transit — 2nd Day Air"; }
+    else { transit = "1 business day"; transitK = "Typical transit — Next Day Air"; }
+    set("t1-total", money(total));
+    set("t1-dim", i(dim) + " lb");
+    set("t1-billable", i(billable) + " lb");
+    set("t1-basecharge", money(baseCharge));
+    set("t1-fscamt", money(fsc));
+    set("t1-cubic", i(cubic) + " in³");
+    set("t1-transit", transit);
+    set("t1-transit-k", transitK);
+  }
+  ["t1-l","t1-w","t1-h","t1-weight","t1-divisor","t1-zone","t1-service","t1-base","t1-perlb","t1-fsc"].forEach(function(id){ on(id, calcT1); });
+
+  /* 2. Transit Time Estimator */
+  var MODES = {
+    parcel:    { label: "Parcel Ground", mpd: 0,    days: null },
+    ltl:       { label: "LTL",           mpd: 450,  days: null },
+    solo:      { label: "FTL Solo",      mpd: 500,  days: null },
+    team:      { label: "FTL Team",      mpd: 900,  days: null },
+    expedited: { label: "Expedited Team", mpd: 1000, days: null }
+  };
+  function modeDays(mode, miles, zone){
+    if (mode === "parcel"){ return zoneDays(zone); }
+    if (mode === "ltl"){ return String(Math.ceil(miles / 450 - 1e-9) + 1); }
+    return String(Math.ceil(miles / MODES[mode].mpd - 1e-9));
+  }
+  function calcT2(){
+    var miles = num("t2-miles"),
+        mode = document.getElementById("t2-mode").value,
+        zone = document.getElementById("t2-zone").value;
+    document.getElementById("t2-zone-wrap").style.display = (mode === "parcel") ? "" : "none";
+    var solo = modeDays("solo", miles, zone),
+        ltl = modeDays("ltl", miles, zone),
+        team = modeDays("team", miles, zone),
+        exp = modeDays("expedited", miles, zone),
+        parcel = modeDays("parcel", miles, zone);
+    set("t2-biglabel", MODES[mode].label + " transit (estimate)");
+    set("t2-big", modeDays(mode, miles, zone));
+    set("t2-solo", solo + " business days");
+    set("t2-ltl", ltl + " business days");
+    set("t2-team", team + " business days");
+    set("t2-expedited", exp + " business days");
+    set("t2-parcel", parcel + " business days");
+    set("t2-parcel-k", "Parcel Ground — zone " + zone + " (typical range)");
+    if (mode === "parcel"){ set("t2-mpd", "Zone table"); set("t2-mpd-k", "Miles per day — not used for Parcel Ground"); }
+    else { set("t2-mpd", i(MODES[mode].mpd) + " mi/day"); set("t2-mpd-k", "Miles per day — " + MODES[mode].label); }
+  }
+  ["t2-miles","t2-mode","t2-zone"].forEach(function(id){ on(id, calcT2); });
+
+  /* 3. Delivery Date Calculator — US federal holidays, OBSERVED dates, 2026-2027 */
+  var HOLIDAYS = {
+    "2026-01-01": 1, "2026-01-19": 1, "2026-02-16": 1, "2026-05-25": 1, "2026-06-19": 1,
+    "2026-07-03": 1, "2026-09-07": 1, "2026-10-12": 1, "2026-11-11": 1, "2026-11-26": 1, "2026-12-25": 1,
+    "2027-01-01": 1, "2027-01-18": 1, "2027-02-15": 1, "2027-05-31": 1, "2027-06-18": 1,
+    "2027-07-05": 1, "2027-09-06": 1, "2027-10-11": 1, "2027-11-11": 1, "2027-11-25": 1, "2027-12-24": 1
+  };
+  var WD = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  var WDS = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+  var MO = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var MOS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  function iso(d){ return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); }
+  function fmtLong(d){ return WD[d.getDay()] + ", " + d.getDate() + " " + MO[d.getMonth()] + " " + d.getFullYear(); }
+  function fmtShort(d){ return WDS[d.getDay()] + " " + d.getDate() + " " + MOS[d.getMonth()] + " " + d.getFullYear(); }
+  function parseShip(v){
+    var p = (v || "").split("-");
+    if (p.length !== 3){ return null; }
+    var d = new Date(parseInt(p[0], 10), parseInt(p[1], 10) - 1, parseInt(p[2], 10));
+    return isNaN(d.getTime()) ? null : d;
+  }
+  function calcT3(){
+    var ship = parseShip(document.getElementById("t3-ship").value);
+    var days = Math.floor(num("t3-days"));
+    var skipWk = document.getElementById("t3-weekends").checked;
+    var skipHol = document.getElementById("t3-holidays").checked;
+    if (!ship){ set("t3-delivery", "Enter a ship date"); return; }
+    if (days <= 0){
+      set("t3-delivery", fmtLong(ship));
+      set("t3-day1", "—"); set("t3-day2", "—"); set("t3-day3", "—");
+      set("t3-day1-k", "Business day 1"); set("t3-day2-k", "Business day 2"); set("t3-day3-k", "Business day 3");
+      set("t3-shipday", fmtShort(ship)); set("t3-weekends-skipped", "0"); set("t3-holidays-skipped", "0");
+      return;
+    }
+    var counted = [], wk = 0, hol = 0;
+    var d = new Date(ship.getTime());
+    while (counted.length < days){
+      d = new Date(d.getFullYear(), d.getMonth(), d.getDate() + 1);
+      var dow = d.getDay();
+      if (skipWk && (dow === 0 || dow === 6)){ wk++; continue; }
+      if (skipHol && HOLIDAYS[iso(d)]){ hol++; continue; }
+      counted.push(new Date(d.getTime()));
+    }
+    var delivery = counted[counted.length - 1];
+    set("t3-delivery", fmtLong(delivery));
+    set("t3-day1", counted[0] ? fmtShort(counted[0]) : "—");
+    set("t3-day2", counted[1] ? fmtShort(counted[1]) : "—");
+    set("t3-day3", counted[2] ? fmtShort(counted[2]) : "—");
+    set("t3-day1-k", "Business day 1" + (days === 1 ? " (delivery)" : ""));
+    set("t3-day2-k", "Business day 2" + (days === 2 ? " (delivery)" : ""));
+    set("t3-day3-k", "Business day 3" + (days === 3 ? " (delivery)" : ""));
+    set("t3-shipday", fmtShort(ship));
+    set("t3-weekends-skipped", String(wk));
+    set("t3-holidays-skipped", String(hol));
+  }
+  ["t3-ship","t3-days","t3-weekends","t3-holidays"].forEach(function(id){ on(id, calcT3); });
+
+  /* 4. Fuel Surcharge Calculator */
+  function calcT4(){
+    var method = document.getElementById("t4-method").value;
+    document.getElementById("t4-group-pct").style.display = (method === "pct") ? "" : "none";
+    document.getElementById("t4-group-permile").style.display = (method === "permile") ? "" : "none";
+    document.getElementById("t4-stats-pct").style.display = (method === "pct") ? "" : "none";
+    document.getElementById("t4-stats-permile").style.display = (method === "permile") ? "" : "none";
+    if (method === "pct"){
+      var linehaul = num("t4-linehaul"), pct = num("t4-pct");
+      var sur = linehaul * pct / 100;
+      set("t4-biglabel", "Fuel surcharge (estimate)");
+      set("t4-big", money(sur));
+      set("t4-linehaulv", money(linehaul));
+      set("t4-pctv", f2(pct) + "%");
+      set("t4-total", money(linehaul + sur));
+    } else {
+      var diesel = num("t4-diesel"), peg = num("t4-peg"), mpg = num("t4-mpg"), miles = num("t4-miles");
+      var perMile = (mpg > 0) ? (diesel - peg) / mpg : 0;
+      var total = perMile * miles;
+      set("t4-biglabel", "Fuel surcharge — per-mile method (estimate)");
+      set("t4-big", money(total));
+      set("t4-dieselv", money(diesel) + "/gal");
+      set("t4-pegv", money(peg) + "/gal");
+      set("t4-mpgv", f1(mpg) + " MPG");
+      set("t4-milesv", i(miles) + " mi");
+      set("t4-permile", "$" + f4(perMile) + "/mi");
+      set("t4-pmtotal", money(total));
+    }
+  }
+  ["t4-method","t4-linehaul","t4-pct","t4-diesel","t4-peg","t4-mpg","t4-miles"].forEach(function(id){ on(id, calcT4); });
+
+  /* 5. Cost Per Mile Calculator */
+  function calcT5(){
+    var fuel = num("t5-fuel"), driver = num("t5-driver"), maint = num("t5-maint"),
+        tolls = num("t5-tolls"), other = num("t5-other"), miles = num("t5-miles");
+    var total = fuel + driver + maint + tolls + other;
+    var pm = function(x){ return (miles > 0) ? x / miles : 0; };
+    set("t5-cpm", money(pm(total)));
+    set("t5-total", money(total));
+    set("t5-fuelpm", money(pm(fuel)) + "/mi");
+    set("t5-driverpm", money(pm(driver)) + "/mi");
+    set("t5-maintpm", money(pm(maint)) + "/mi");
+    set("t5-tollspm", money(pm(tolls)) + "/mi");
+    set("t5-otherpm", money(pm(other)) + "/mi");
+  }
+  ["t5-fuel","t5-driver","t5-maint","t5-tolls","t5-other","t5-miles"].forEach(function(id){ on(id, calcT5); });
+
+  /* 6. LTL vs Parcel Comparison */
+  function calcT6(){
+    var cartons = num("t6-cartons"), wt = num("t6-weight"),
+        L = num("t6-l"), W = num("t6-w"), H = num("t6-h"),
+        divisor = num("t6-divisor"), base = num("t6-base"), perlb = num("t6-perlb"),
+        ltlRate = num("t6-ltlrate"), ltlMin = num("t6-ltlmin");
+    var cubic = (L > 0 && W > 0 && H > 0) ? L * W * H : 0;
+    var dim = (cubic > 0 && divisor > 0) ? dimCeil(cubic / divisor) : 0;
+    var billable = Math.max(wt, dim);
+    var parcelPer = base + billable * perlb;
+    var parcelTotal = cartons * parcelPer;
+    var totalWt = cartons * wt;
+    var cwt = totalWt / 100;
+    var ltlTotal = Math.max(ltlMin, cwt * ltlRate);
+    var verdict = "", verdictPct = "";
+    if (parcelTotal === ltlTotal){ verdict = "Same cost on the entered rates"; verdictPct = "No saving either way"; }
+    else if (ltlTotal < parcelTotal){
+      var save = parcelTotal - ltlTotal;
+      verdict = "LTL cheaper by " + money(save);
+      verdictPct = f1(save / parcelTotal * 100) + "% cheaper than parcel";
+    } else {
+      var saveP = ltlTotal - parcelTotal;
+      verdict = "Parcel cheaper by " + money(saveP);
+      verdictPct = f1(saveP / ltlTotal * 100) + "% cheaper than LTL";
+    }
+    set("t6-verdict", verdict);
+    set("t6-verdict-pct", verdictPct);
+    set("t6-parcel", money(parcelTotal));
+    set("t6-ltl", money(ltlTotal));
+    set("t6-parcelper", money(parcelPer));
+    set("t6-dim", i(dim) + " lb");
+    set("t6-billable", i(billable) + " lb");
+    set("t6-totalwt", i(totalWt) + " lb · " + f2(cwt) + " CWT");
+  }
+  ["t6-cartons","t6-weight","t6-l","t6-w","t6-h","t6-divisor","t6-base","t6-perlb","t6-ltlrate","t6-ltlmin"].forEach(function(id){ on(id, calcT6); });
+
+  calcT1(); calcT2(); calcT3(); calcT4(); calcT5(); calcT6();
+})();
+</script>
+</body>
+</html>
