@@ -785,24 +785,34 @@
     var cwt = totalWt / 100;
     var ltlTotal = Math.max(ltlMin, cwt * ltlRate);
     var verdict = "", verdictPct = "";
-    if (parcelTotal === ltlTotal){ verdict = "Same cost on the entered rates"; verdictPct = "No saving either way"; }
+    /* Error identification (WCAG 3.3.1): name what is wrong and how to fix it
+       in text; never show NaN/Infinity or a verdict computed from negatives. */
+    var inputError = !(cartons > 0) || !(wt > 0) || L < 0 || W < 0 || H < 0 ||
+        base < 0 || perlb < 0 || ltlRate < 0 || ltlMin < 0;
+    if (inputError){
+      verdict = "Enter cartons and weight per carton above zero";
+      verdictPct = "Dimensions and rates must not be negative — check the Tool 6 fields above";
+    }
+    else if (parcelTotal === ltlTotal){ verdict = "Same cost on the entered rates"; verdictPct = "No saving either way"; }
     else if (ltlTotal < parcelTotal){
       var save = parcelTotal - ltlTotal;
       verdict = "LTL cheaper by " + money(save);
-      verdictPct = f1(save / parcelTotal * 100) + "% cheaper than parcel";
+      verdictPct = (parcelTotal > 0) ? f1(save / parcelTotal * 100) + "% cheaper than parcel"
+                                     : "No percentage — the parcel total is $0";
     } else {
       var saveP = ltlTotal - parcelTotal;
       verdict = "Parcel cheaper by " + money(saveP);
-      verdictPct = f1(saveP / ltlTotal * 100) + "% cheaper than LTL";
+      verdictPct = (ltlTotal > 0) ? f1(saveP / ltlTotal * 100) + "% cheaper than LTL"
+                                  : "No percentage — the LTL total is $0";
     }
     set("t6-verdict", verdict);
     set("t6-verdict-pct", verdictPct);
-    set("t6-parcel", money(parcelTotal));
-    set("t6-ltl", money(ltlTotal));
-    set("t6-parcelper", money(parcelPer));
-    set("t6-dim", i(dim) + " lb");
-    set("t6-billable", i(billable) + " lb");
-    set("t6-totalwt", i(totalWt) + " lb · " + f2(cwt) + " CWT");
+    set("t6-parcel", inputError ? "—" : money(parcelTotal));
+    set("t6-ltl", inputError ? "—" : money(ltlTotal));
+    set("t6-parcelper", inputError ? "—" : money(parcelPer));
+    set("t6-dim", inputError ? "—" : i(dim) + " lb");
+    set("t6-billable", inputError ? "—" : i(billable) + " lb");
+    set("t6-totalwt", inputError ? "—" : i(totalWt) + " lb · " + f2(cwt) + " CWT");
   }
   ["t6-cartons","t6-weight","t6-l","t6-w","t6-h","t6-divisor","t6-base","t6-perlb","t6-ltlrate","t6-ltlmin"].forEach(function(id){ on(id, calcT6); });
 
